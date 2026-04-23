@@ -2,11 +2,11 @@ I recreated the landing page with responsive design, reusable components, smooth
 
 ## Live Link
 
-Add your Vercel link here
+https://accredian-omega.vercel.app/
 
 ## GitHub Repository
 
-Add your GitHub repo link here
+https://github.com/PRANITHA828/Accredian
 
 ---
 
